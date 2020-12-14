@@ -1,1 +1,1 @@
-//Shortcut
+[Shortcut](https://github.com/procyon0/TIL/wiki/Shortcut)
